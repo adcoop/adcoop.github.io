@@ -29,7 +29,21 @@ redirect_from:
 .page__content p strong:only-child {
   font-size: 1.05em;
 }
+/* Jump-to-section button row */ 
+.research-nav { 
+display: flex; flex-wrap: wrap; gap: 0.5em; margin: 0 0 1.5em 0; 
+} 
+.research-nav .btn { 
+margin: 0; text-decoration: none; 
+}
 </style>
+
+<div class="research-nav">
+  <a href="#bloc-voting" class="btn btn--primary">Local Politics and Accountability</a>
+  <a href="#disaster-politics" class="btn btn--primary">Disaster Politics</a>
+  <a href="#water-politics" class="btn btn--primary">Water Politics</a>
+  <a href="#methodology" class="btn btn--primary">Methodology</a>
+</div>
 
 My research is organized around four areas. Please email me for copies of any work in progress.
 
