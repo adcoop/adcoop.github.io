@@ -45,9 +45,9 @@ Cooperman, Alicia. 2024. "Bloc Voting for Electoral Accountability." *American P
 
 **Under Review**
 
-Cooperman, Alicia, Andrea Junqueira, Thiago Moreira, and Manuela Muñoz. "Local Distributive Politics: Bloc Voting and Public Service Provision in Brazil." Part of Symposium: Comparative Urban Politics in the Global South; under review at *Urban Affairs Review*.
+Cooperman, Alicia, Andrea Junqueira, Thiago Moreira, and Manuela Muñoz. "Local Distributive Politics: Bloc Voting and Public Service Provision in Brazil." Part of Symposium: Comparative Urban Politics in the Global South; invited to revise and resubmit (R\&R) at *Urban Affairs Review*.
 
-Cooperman, Alicia, and Emily Rains. "Climate Politics from the Margins: Environmental Knowledge, Policy Awareness and Claim-Making in Urban Slums." Part of "Climate Change in your Backyard" Special Issue Convening; under review at *Urban Affairs Review*.
+Cooperman, Alicia, and Emily Rains. "Climate Politics from the Margins: Environmental Knowledge, Policy Awareness and Claim-Making in Urban Slums." Part of "Climate Change in your Backyard" Special Issue Convening; invited to revise and resubmit (R\&R) at *Urban Affairs Review*.
 
 **Working Papers**
 
@@ -65,6 +65,8 @@ Trojahn, Kyle, Sara Constantino, Alicia Cooperman, and Manuela Muñoz Fuerte. "C
 
 **Peer-Reviewed Articles**
 
+Constantino, Sara, Alicia Cooperman, Sophia Jingxuan Hu, and Dan Ziebarth. 2026. "Extreme Weather Impacts and Climate Policy Preferences in India and the United States." Accepted at *Climatic Change*.
+
 Andrews, Talbot, Sara Constantino, Alicia Cooperman, and Alexander Gard-Murray. 2025. "Paying Attention and Paying the Costs: Wildfires in the American West." *Climatic Change* 178: 159. <https://doi.org/10.1007/s10584-025-03998-1>
 
 Sisco, Matthew, Sara Constantino, Yu Gao, Massimo Tavoni, Alicia Cooperman, Valentina Bosetti, and Elke Weber. 2023. "Examining Evidence for the Finite Pool of Worry and Finite Pool of Attention Hypotheses." *Global Environmental Change* 78: 102622. <https://doi.org/10.1016/j.gloenvcha.2022.102622>
@@ -80,7 +82,6 @@ Constantino, Sara, Alicia Cooperman, and Thiago Moreira. 2021. "Voting in a Glob
 
 Constantino, Sara, Alicia Cooperman, Jessica Geiger, Manuela Muñoz, Aksel Sundström, and Lauren Yehle. "The Political Costs and Benefits of Natural Disasters: Synthesis Proposal for APSR." Invitation for full synthesis at *American Political Science Review*.
 
-Constantino, Sara, Alicia Cooperman, Sophia Jingxuan Hu, and Dan Ziebarth. "Extreme Weather Impacts and Climate Policy Preferences in India and the United States." Under review after resubmission (R&R) at *Climatic Change*.
 
 **Working Papers**
 
@@ -114,7 +115,7 @@ Cooperman, Alicia, Alexandra R. McLarty, and Brigitte Seim. 2025. "Análise da A
 
 **Under Review**
 
-Cooperman, Alicia, Manuela Muñoz Fuerte, James Doss-Gollin, Miguel Méndez-Alvarado, and Alex Mayer. "Before and After Piped Water Expansion: Water Security, Water Use Patterns, and Trust in Water Quality." Under review at *Water Resources Research*.
+Cooperman, Alicia, Manuela Muñoz Fuerte, James Doss-Gollin, Miguel Méndez-Alvarado, and Alex Mayer. "Before and After Piped Water Expansion: Water Security, Water Use Patterns, and Trust in Water Quality." Invited to revise and resubmit (R\&R) at *Water Resources Research*.
 
 ## Methodology: Tools and Applications for Political Science and Environmental Studies {#methodology}
 
