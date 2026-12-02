@@ -45,9 +45,9 @@ Cooperman, Alicia. 2024. "Bloc Voting for Electoral Accountability." *American P
 
 **Under Review**
 
-Cooperman, Alicia, Andrea Junqueira, Thiago Moreira, and Manuela Muñoz. "Local Distributive Politics: Bloc Voting and Public Service Provision in Brazil." Part of Symposium: Comparative Urban Politics in the Global South; invited to revise and resubmit (R\&R) at *Urban Affairs Review*.
+Cooperman, Alicia, Andrea Junqueira, Thiago Moreira, and Manuela Muñoz. "Local Distributive Politics: Bloc Voting and Public Service Provision in Brazil." Part of Symposium: Comparative Urban Politics in the Global South; invited to revise and resubmit (R&R) at *Urban Affairs Review*.
 
-Cooperman, Alicia, and Emily Rains. "Climate Politics from the Margins: Environmental Knowledge, Policy Awareness and Claim-Making in Urban Slums." Part of "Climate Change in your Backyard" Special Issue Convening; invited to revise and resubmit (R\&R) at *Urban Affairs Review*.
+Cooperman, Alicia, and Emily Rains. "Climate Politics from the Margins: Environmental Knowledge, Policy Awareness and Claim-Making in Urban Slums." Part of "Climate Change in your Backyard" Special Issue Convening; invited to revise and resubmit (R&R) at *Urban Affairs Review*.
 
 **Working Papers**
 
@@ -115,7 +115,7 @@ Cooperman, Alicia, Alexandra R. McLarty, and Brigitte Seim. 2025. "Análise da A
 
 **Under Review**
 
-Cooperman, Alicia, Manuela Muñoz Fuerte, James Doss-Gollin, Miguel Méndez-Alvarado, and Alex Mayer. "Before and After Piped Water Expansion: Water Security, Water Use Patterns, and Trust in Water Quality." Invited to revise and resubmit (R\&R) at *Water Resources Research*.
+Cooperman, Alicia, Manuela Muñoz Fuerte, James Doss-Gollin, Miguel Méndez-Alvarado, and Alex Mayer. "Before and After Piped Water Expansion: Water Security, Water Use Patterns, and Trust in Water Quality." Invited to revise and resubmit (R&R) at *Water Resources Research*.
 
 ## Methodology: Tools and Applications for Political Science and Environmental Studies {#methodology}
 
