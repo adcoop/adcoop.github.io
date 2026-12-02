@@ -23,9 +23,7 @@ My work has been published in *American Political Science Review*, *Proceedings 
 
 I received a Ph.D. in Political Science from [Columbia University](https://polisci.columbia.edu/) in 2019. I received a Master of International Affairs (MIA) in 2013 from UC San Diego's School of Global Policy & Strategy (formerly IR/PS). I graduated Phi Beta Kappa from Stanford University in 2008 with a B.A. in Human Biology.
 
-I have current or former affiliations with the [Household Water Insecurity Experiences (HWISE) Research Coordination Network](https://hwise-rcn.org/), the Research and Engagement for Action on Climate and Health (REACH) Center, the Local Sustainable Governance Policy Lab, and the Alliance for a Sustainable Future at George Washington University, the Princeton Behavioral Science for Policy Lab and [Brazil LAB](https://brazillab.princeton.edu/), [Fundação Getúlio Vargas (FGV)](https://ebape.fgv.br/en) in Rio de Janeiro, Brazil, and [Universidade Federal do Ceará (UFC)](http://www.ufc.br/) in Fortaleza, Brazil.
-
-Co-organizer of the [DMV Workshop in Empirical Political Science](https://sites.google.com/view/dmv-weps/home) (DMV-WEPS).
+I have current or former affiliations with the [Household Water Insecurity Experiences (HWISE) Research Coordination Network](https://hwise-rcn.org/), the Research and Engagement for Action on Climate and Health (REACH) Center, the Local Sustainable Governance Policy Lab, and the Alliance for a Sustainable Future at George Washington University, the Princeton Behavioral Science for Policy Lab and [Brazil LAB](https://brazillab.princeton.edu/), [Fundação Getúlio Vargas (FGV)](https://ebape.fgv.br/en) in Rio de Janeiro, Brazil, and [Universidade Federal do Ceará (UFC)](http://www.ufc.br/) in Fortaleza, Brazil. I am co-organizer of the [DMV Workshop in Empirical Political Science](https://sites.google.com/view/dmv-weps/home) (DMV-WEPS).
 
 In my free time, you can find me traveling and going to concerts with my wife, playing clarinet in DC's Different Drummers Symphonic Band, and running or hiking in Rock Creek Park.
 
