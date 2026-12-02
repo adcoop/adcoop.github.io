@@ -125,7 +125,7 @@ Slough, Tara, Daniel Rubenson, Ro'ee Levy, Francisco Alpizar Rodriguez, María B
 
 **Book Chapters**
 
-Cooperman, Alicia, Alexandra R. McLarty, and Brigitte Seim. 2025. "Análise da Adopção de um Programa de Monitoramento Comunitário das Águas Subterrâneas." In *Experiências da Insegurança Hídrica no Brasil: Teórico-Metodológicas e Configurações Sociais*, edited by Jader de Oliveira Santos, Vanessa Empinotti, Paula Tomaz, and Wendy Jepson. Coleção Metrópoles, Expressão Gráfica e Editora. In press.
+Cooperman, Alicia, Alexandra R. McLarty, and Brigitte Seim. 2025. "Análise da Adopção de um Programa de Monitoramento Comunitário das Águas Subterrâneas." In *Experiências da Insegurança Hídrica no Brasil: Teórico-Metodológicas e Configurações Sociais*, edited by Jader de Oliveira Santos, Vanessa Empinotti, Paula Tomaz, and Wendy Jepson. Coleção Metrópoles, Expressão Gráfica e Editora. <https://ondasbrasil.org/experiencias-da-inseguranca-hidrica-no-brasil>
 
 **Under Review**
 
